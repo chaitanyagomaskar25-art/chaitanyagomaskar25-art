@@ -86,8 +86,9 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
   <a href="https://github.com/" title="GitHub">
     <img src="https://cdn.simpleicons.org/github/FFFFFF" width="55" height="55" alt="GitHub"/>
   </a>&nbsp;&nbsp;&nbsp;
- <img src="https://skillicons.dev/icons?i=vscode"
-     alt="VS Code" width="55" height="55">
+<a href="https://code.visualstudio.com/" title="Visual Studio Code">
+  <img src="https://skillicons.dev/icons?i=vscode"
+     alt="VS Code" width="55" height="55"></a>
 &nbsp;&nbsp;&nbsp;
   <a href="https://streamlit.io/" title="Streamlit">
     <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="55" height="55" alt="Streamlit"/>
@@ -98,8 +99,11 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
   <a href="https://pandas.pydata.org/" title="Pandas">
     <img src="https://cdn.simpleicons.org/pandas/150458" width="55" height="55" alt="Pandas"/>
   </a>&nbsp;&nbsp;&nbsp;
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg"
-     alt="Matplotlib" width="55" height="55">&nbsp;&nbsp;&nbsp;
+
+<a href="https://matplotlib.org/" title="Matplotlib">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg"
+     alt="Matplotlib" width="55" height="55">
+</a>&nbsp;&nbsp;&nbsp;
   <a href="https://plotly.com/" title="Plotly">
     <img src="https://cdn.simpleicons.org/plotly/3F4F75" width="55" height="55" alt="Plotly"/>
   </a>&nbsp;&nbsp;&nbsp;
