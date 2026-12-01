@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:312E81,50:6D28D9,100:0891B2&text=CHAI%20TANYA&fontColor=ffffff&fontSize=52&fontAlignY=40&animation=twinkling" alt="Purple and blue animated profile banner" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:312E81,50:6D28D9,100:0891B2&text=CHAITANYA&fontColor=ffffff&fontSize=52&fontAlignY=40&animation=twinkling" alt="Purple and blue animated profile banner" width="100%" />
 </p>
 
 <p align="center">
