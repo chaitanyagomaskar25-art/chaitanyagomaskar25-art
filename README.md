@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/chaitanyagomaskar25-art">
     <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
   </a>
   <a href="https://www.linkedin.com/in/chaitanya-gomaskar-347189361/">
