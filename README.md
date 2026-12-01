@@ -122,12 +122,12 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
+    src="https://github-readme-stats.vercel.app/api?chaitanyagomaskar25-art&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
     alt="GitHub Statistics"
     height="180"
   />
   <img
-    src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com?chaitanyagomaskar25-art&theme=tokyonight&hide_border=true"
     alt="GitHub Streak"
     height="180"
   />
@@ -135,7 +135,7 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?chaitanyagomaskar25-art&layout=compact&theme=tokyonight&hide_border=true"
     alt="Top Languages"
     height="180"
   />
