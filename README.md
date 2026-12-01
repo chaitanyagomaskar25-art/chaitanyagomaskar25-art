@@ -43,10 +43,6 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
 ## 🛠️ Tech Stack & Technologies
 
 <p align="center">
-  <i>Hover over an icon to see its name • Click to explore the official website</i>
-</p>
-
-<p align="center">
   <a href="https://www.python.org/" title="Python">
     <img src="https://cdn.simpleicons.org/python/3776AB" width="55" height="55" alt="Python"/>
   </a>&nbsp;&nbsp;&nbsp;
