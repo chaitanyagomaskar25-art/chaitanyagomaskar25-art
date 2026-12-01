@@ -40,25 +40,22 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
 
 ## 🛠️ Tech Stack
 
-### Languages
+
 
 <p>
   <img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML and CSS icons" />
 </p>
 
-### Frontend
 
 <p>
   <img src="https://skillicons.dev/icons?i=react,tailwind" alt="React and Tailwind CSS icons" />
 </p>
 
-### Backend
 
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Node.js and Express icons" />
 </p>
 
-### Databases and Developer Tools
 
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,vscode,postman" alt="MongoDB, MySQL, Git, GitHub, VS Code and Postman icons" />
