@@ -40,7 +40,7 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
 
 
 
-<h2 align="center">🛠️ Tech Stack & Technologies</h2>
+## 🛠️ Tech Stack & Technologies
 
 <p align="center">
   <i>Hover over an icon to see its name • Click to explore the official website</i>
@@ -87,8 +87,9 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
     <img src="https://cdn.simpleicons.org/github/FFFFFF" width="55" height="55" alt="GitHub"/>
   </a>&nbsp;&nbsp;&nbsp;
   <a href="https://code.visualstudio.com/" title="Visual Studio Code">
-    <img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="55" height="55" alt="VS Code"/>
-  </a>&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/visualstudiocode/007ACC"
+       alt="VS Code" width="55" height="55">
+</a>&nbsp;&nbsp;&nbsp;
   <a href="https://streamlit.io/" title="Streamlit">
     <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="55" height="55" alt="Streamlit"/>
   </a>&nbsp;&nbsp;&nbsp;
@@ -99,8 +100,9 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
     <img src="https://cdn.simpleicons.org/pandas/150458" width="55" height="55" alt="Pandas"/>
   </a>&nbsp;&nbsp;&nbsp;
   <a href="https://matplotlib.org/" title="Matplotlib">
-    <img src="https://cdn.simpleicons.org/matplotlib/11557C" width="55" height="55" alt="Matplotlib"/>
-  </a>&nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/matplotlib/11557C"
+       alt="Matplotlib" width="55" height="55">
+</a>&nbsp;&nbsp;&nbsp;
   <a href="https://plotly.com/" title="Plotly">
     <img src="https://cdn.simpleicons.org/plotly/3F4F75" width="55" height="55" alt="Plotly"/>
   </a>&nbsp;&nbsp;&nbsp;
