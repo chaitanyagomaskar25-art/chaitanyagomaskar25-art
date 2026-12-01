@@ -121,11 +121,7 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=chaitanyagomaskar25-art&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"
-    alt="GitHub Statistics"
-    height="180"
-  />
+
   <img
     src="https://streak-stats.demolab.com?user=chaitanyagomaskar25-art&theme=tokyonight&hide_border=true"
     alt="GitHub Streak"
@@ -133,13 +129,6 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
   />
 </p>
 
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaitanyagomaskar25-art&layout=compact&theme=tokyonight&hide_border=true"
-    alt="Top Languages"
-    height="180"
-  />
-</p>
 
 
 ## 🎯 Goals
