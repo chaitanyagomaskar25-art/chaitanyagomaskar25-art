@@ -40,65 +40,72 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
 
 
 
-<h2 align="center">🛠️ Tech Stack</h2>
+<h2 align="center">🛠️ Tech Stack & Technologies</h2>
+
+<p align="center">
+  <i>Hover over an icon to see its name • Click to explore the official website</i>
+</p>
 
 <p align="center">
   <a href="https://www.python.org/" title="Python">
-    <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python">
-  </a>
+    <img src="https://cdn.simpleicons.org/python/3776AB" width="55" height="55" alt="Python"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript">
-    <img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript">
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML">
-    <img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML">
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS">
-    <img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS">
-  </a>
-  <a href="https://react.dev/" title="React.js">
-    <img src="https://skillicons.dev/icons?i=react" height="48" alt="React">
-  </a>
+    <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="55" height="55" alt="JavaScript"/>
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5">
+    <img src="https://cdn.simpleicons.org/html5/E34F26" width="55" height="55" alt="HTML5"/>
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3">
+    <img src="https://cdn.simpleicons.org/css/1572B6" width="55" height="55" alt="CSS3"/>
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://react.dev/" title="React">
+    <img src="https://cdn.simpleicons.org/react/61DAFB" width="55" height="55" alt="React"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://tailwindcss.com/" title="Tailwind CSS">
-    <img src="https://skillicons.dev/icons?i=tailwind" height="48" alt="Tailwind">
-  </a>
+    <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="55" height="55" alt="Tailwind CSS"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://nodejs.org/" title="Node.js">
-    <img src="https://skillicons.dev/icons?i=nodejs" height="48" alt="Node.js">
-  </a>
+    <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="55" height="55" alt="Node.js"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://expressjs.com/" title="Express.js">
-    <img src="https://skillicons.dev/icons?i=express" height="48" alt="Express">
-  </a>
+    <img src="https://cdn.simpleicons.org/express/FFFFFF" width="55" height="55" alt="Express.js"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.mongodb.com/" title="MongoDB">
-    <img src="https://skillicons.dev/icons?i=mongodb" height="48" alt="MongoDB">
-  </a>
+    <img src="https://cdn.simpleicons.org/mongodb/47A248" width="55" height="55" alt="MongoDB"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://www.mysql.com/" title="MySQL">
-    <img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL">
+    <img src="https://cdn.simpleicons.org/mysql/4479A1" width="55" height="55" alt="MySQL"/>
   </a>
+</p>
+
+<p align="center">
   <a href="https://git-scm.com/" title="Git">
-    <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git">
-  </a>
+    <img src="https://cdn.simpleicons.org/git/F05032" width="55" height="55" alt="Git"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/" title="GitHub">
-    <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub">
-  </a>
-  <a href="https://code.visualstudio.com/" title="VS Code">
-    <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="VS Code">
-  </a>
+    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="55" height="55" alt="GitHub"/>
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://code.visualstudio.com/" title="Visual Studio Code">
+    <img src="https://cdn.simpleicons.org/visualstudiocode/007ACC" width="55" height="55" alt="VS Code"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://streamlit.io/" title="Streamlit">
-    <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" height="28" alt="Streamlit">
-  </a>
+    <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="55" height="55" alt="Streamlit"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://numpy.org/" title="NumPy">
-    <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" height="28" alt="NumPy">
-  </a>
+    <img src="https://cdn.simpleicons.org/numpy/013243" width="55" height="55" alt="NumPy"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://pandas.pydata.org/" title="Pandas">
-    <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" height="28" alt="Pandas">
-  </a>
+    <img src="https://cdn.simpleicons.org/pandas/150458" width="55" height="55" alt="Pandas"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://matplotlib.org/" title="Matplotlib">
-    <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" height="28" alt="Matplotlib">
-  </a>
+    <img src="https://cdn.simpleicons.org/matplotlib/11557C" width="55" height="55" alt="Matplotlib"/>
+  </a>&nbsp;&nbsp;&nbsp;
   <a href="https://plotly.com/" title="Plotly">
-    <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" height="28" alt="Plotly">
-  </a>
-  <a href="https://ai.google.dev/" title="AI and Machine Learning">
-    <img src="https://img.shields.io/badge/AI%20%2F%20ML-8A2BE2?style=for-the-badge&logo=googlecloud&logoColor=white" height="28" alt="AI/ML">
+    <img src="https://cdn.simpleicons.org/plotly/3F4F75" width="55" height="55" alt="Plotly"/>
+  </a>&nbsp;&nbsp;&nbsp;
+  <a href="https://ai.google.dev/" title="AI & Machine Learning">
+    <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="55" height="55" alt="AI & Machine Learning"/>
   </a>
 </p>
 
