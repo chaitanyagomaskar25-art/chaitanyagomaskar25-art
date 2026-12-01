@@ -111,23 +111,6 @@ I'm a student developer who enjoys turning ideas into practical, responsive, and
 
 **Also familiar with:** Thunder Client and MongoDB Compass.
 
-## 💼 Featured Project
-
-### 🏡 DBI-Properties — Property Management and Verification Platform
-
-A full-stack property platform with property verification workflows and role-based functionality.
-
-**My contributions**
-- Developed backend REST API endpoints for property verification.
-- Implemented verification actions, including approval, rejection, and requests for additional information.
-- Built property reporting functionality.
-- Developed interfaces for dealer, verification officer, and verification reviewer workflows.
-- Integrated frontend and backend features.
-- Tested API routes with Thunder Client and debugged integration issues.
-- Worked on role-based access and improvements to application reliability.
-
-**Technologies:** React.js · Node.js · Express.js · MongoDB
-
 ## 📚 Currently Learning
 
 - Data Structures and Algorithms using Python.
