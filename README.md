@@ -1,211 +1,228 @@
-<!-- Replace YOUR_GITHUB_USERNAME with your GitHub username throughout this file. -->
-
-<h1 align="center">Hey there, I'm Chaitanya Gomaskar 👋</h1>
-
-<h3 align="center">Full-Stack Developer | React.js Developer | Student Developer</h3>
-
-
+ <!-- PROFILE HEADER -->
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2800&pause=1100&color=8B5CF6&center=true&vCenter=true&repeat=true&width=750&height=60&lines=Full-Stack+Developer+%7C+Building+Digital+Experiences;React.js+%E2%80%A2+Node.js+%E2%80%A2+Express.js+%E2%80%A2+MongoDB;Turning+Ideas+Into+Scalable+Solutions;Exploring+Data+Structures+%26+Algorithms+with+Python;Learning.+Building.+Improving.+Every+Day."
-    alt="Full-stack developer animated introduction"
-  />
-</p>
-
-
-
-<!-- ANIMATED HEADER -->
-<p align="center">
-  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:020617,35:172554,70:312E81,100:0891B2&text=CHAITANYA%20GOMASKAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20STUDENT%20DEVELOPER&descSize=16&descColor=BAE6FD&descAlignY=59&animation=twinkling"
     width="100%"
-    src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:172554,70:312E81,100:0891B2&text=CHAITANYA%20GOMASKAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descSize=16&descColor=BAE6FD&descAlignY=58&animation=twinkling&stroke=38BDF8&strokeWidth=1"
-    alt="Chaitanya Gomaskar - Developer Portfolio"
+    alt="Chaitanya Gomaskar profile banner"
   />
 </p>
 
-<!-- TYPING ANIMATION -->
+<!-- ANIMATED INTRODUCTION -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
+  <a href="https://readme-typing-svg.demolab.com">
     <img
-      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Turning+Ideas+Into+Real+Projects;Exploring+AI%2FML+%26+Data+Science;Learning+DSA+One+Problem+At+A+Time"
-      alt="Typing SVG"
+      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=750&height=55&lines=Building+Modern+Web+Applications;React.js+%E2%80%A2+Node.js+%E2%80%A2+Express.js+%E2%80%A2+MongoDB;Turning+Ideas+Into+Practical+Solutions;Exploring+AI%2FML+%26+Data+Science;Learning+DSA+with+Python"
+      alt="Animated developer introduction"
     />
   </a>
 </p>
 
-<p align="center">
-  <a href="#about-me"><img src="https://img.shields.io/badge/ABOUT-0B1220?style=for-the-badge&logo=readme&logoColor=38BDF8" /></a>
-  <a href="#tech-stack"><img src="https://img.shields.io/badge/TECH%20STACK-172554?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8" /></a>
-  <a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-312E81?style=for-the-badge&logo=github&logoColor=FFFFFF" /></a>
-  <a href="#github-analytics"><img src="https://img.shields.io/badge/ANALYTICS-164E63?style=for-the-badge&logo=githubactions&logoColor=FFFFFF" /></a>
-  <a href="#connect"><img src="https://img.shields.io/badge/CONNECT-0E7490?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" /></a>
-</p>
-
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:312E81,50:38BDF8,100:06B6D4"
-    width="100%"
-    alt=""
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://komarev.com/ghpvc/?username=chaitanyagomaskar25-art&label=PROFILE%20VIEWS&color=0891B2&style=for-the-badge"
-    alt="Profile views"
-  />
-</p>
-
-<p align="center">
-  <a href="https://github.com/chaitanyagomaskar25-art" title="Explore my GitHub projects">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/chaitanya-gomaskar-347189361/" title="Connect with me on LinkedIn">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
-
-
+<!-- PROFILE LINKS -->
 <p align="center">
   <a href="https://github.com/chaitanyagomaskar25-art">
-    <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" alt="GitHub profile" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/chaitanya-gomaskar-347189361/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile" />
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
+  <a href="https://github.com/chaitanyagomaskar25-art?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-Explore-312E81?style=for-the-badge&logo=github&logoColor=white" alt="Repositories"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=chaitanyagomaskar25-art&label=PROFILE%20VIEWS&color=0891B2&style=flat-square" alt="Profile views"/>
+</p>
+
+---
+
+<!-- NAVIGATION -->
+<h2 align="center">🧭 Explore My Profile</h2>
+
+<p align="center">
+  <a href="#-about-me">About Me</a> •
+  <a href="#-tech-stack">Tech Stack</a> •
+  <a href="#-currently-learning">Learning</a> •
+  <a href="#-featured-work">Projects</a> •
+  <a href="#-github-analytics">Analytics</a> •
+  <a href="#-connect-with-me">Connect</a>
 </p>
 
 ---
 
 ## 🚀 About Me
 
-I'm a student developer who enjoys turning ideas into practical, responsive, and user-friendly web applications. I like working across the frontend and backend, understanding how systems fit together, and improving my skills by building real projects.
+Hey! I'm **Chaitanya Gomaskar**, a student developer passionate about building practical applications and exploring modern technologies.
 
-- 💻 Interested in full-stack web development and building end-to-end applications.
-- ⚛️ Creating responsive interfaces with React.js, JavaScript, HTML, CSS, and Tailwind CSS.
-- 🔧 Building backend services and REST APIs with Node.js and Express.js.
+I enjoy working on both frontend and backend development, solving real-world problems, and continuously improving my technical skills through hands-on projects.
+
+- 💻 Interested in full-stack development and end-to-end application building.
+- ⚛️ Building responsive user interfaces with React.js and Tailwind CSS.
+- 🔧 Developing backend services and REST APIs using Node.js and Express.js.
 - 🗄️ Working with MongoDB and SQL databases.
-- 🐍 Improving my problem-solving skills through Data Structures and Algorithms using Python.
-- 🧪 Testing APIs and debugging integration issues with Postman and Thunder Client.
-- 🤝 Interested in collaborating with developers and contributing to meaningful projects.
-- 🎯 Working towards becoming a well-rounded full-stack developer.
-
-> "Build with curiosity. Improve with consistency."
-
-
-
-## 🛠️ Tech Stack & Technologies
+- 🐍 Practising Data Structures and Algorithms using Python.
+- 📊 Exploring data analysis, visualization, and AI/ML.
+- 🧪 Testing APIs and debugging applications using Postman and Thunder Client.
+- 🤝 Interested in collaboration, open source, and learning from other developers.
 
 <p align="center">
-  <a href="https://www.python.org/" title="Python">
-    <img src="https://cdn.simpleicons.org/python/3776AB" width="55" height="55" alt="Python"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript">
-    <img src="https://cdn.simpleicons.org/javascript/F7DF1E" width="55" height="55" alt="JavaScript"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5">
-    <img src="https://cdn.simpleicons.org/html5/E34F26" width="55" height="55" alt="HTML5"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3">
-    <img src="https://cdn.simpleicons.org/css/1572B6" width="55" height="55" alt="CSS3"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://react.dev/" title="React">
-    <img src="https://cdn.simpleicons.org/react/61DAFB" width="55" height="55" alt="React"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://tailwindcss.com/" title="Tailwind CSS">
-    <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" width="55" height="55" alt="Tailwind CSS"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://nodejs.org/" title="Node.js">
-    <img src="https://cdn.simpleicons.org/nodedotjs/339933" width="55" height="55" alt="Node.js"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://expressjs.com/" title="Express.js">
-    <img src="https://cdn.simpleicons.org/express/FFFFFF" width="55" height="55" alt="Express.js"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.mongodb.com/" title="MongoDB">
-    <img src="https://cdn.simpleicons.org/mongodb/47A248" width="55" height="55" alt="MongoDB"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://www.mysql.com/" title="MySQL">
-    <img src="https://cdn.simpleicons.org/mysql/4479A1" width="55" height="55" alt="MySQL"/>
-  </a>
+  <i>"Great things are built one improvement at a time."</i>
+</p>
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+
+<p align="center">
+  <a href="https://www.python.org/" title="Python"><img src="https://skillicons.dev/icons?i=python" width="48" alt="Python"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" title="JavaScript"><img src="https://skillicons.dev/icons?i=javascript" width="48" alt="JavaScript"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" title="HTML5"><img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML5"/></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" title="CSS3"><img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3"/></a>
+</p>
+
+### 🌐 Frontend Development
+
+<p align="center">
+  <a href="https://react.dev/" title="React.js"><img src="https://skillicons.dev/icons?i=react" width="48" alt="React"/></a>
+  <a href="https://tailwindcss.com/" title="Tailwind CSS"><img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS"/></a>
+</p>
+
+### ⚙️ Backend & Database
+
+<p align="center">
+  <a href="https://nodejs.org/" title="Node.js"><img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js"/></a>
+  <a href="https://expressjs.com/" title="Express.js"><img src="https://skillicons.dev/icons?i=express" width="48" alt="Express.js"/></a>
+  <a href="https://www.mongodb.com/" title="MongoDB"><img src="https://skillicons.dev/icons?i=mongodb" width="48" alt="MongoDB"/></a>
+  <a href="https://www.mysql.com/" title="MySQL"><img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL"/></a>
+</p>
+
+### 📊 Data Science & AI/ML
+
+<p align="center">
+  <a href="https://numpy.org/" title="NumPy"><img src="https://cdn.simpleicons.org/numpy/013243" width="48" alt="NumPy"/></a>
+  <a href="https://pandas.pydata.org/" title="Pandas"><img src="https://cdn.simpleicons.org/pandas/150458" width="48" alt="Pandas"/></a>
+  <a href="https://matplotlib.org/" title="Matplotlib"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48" alt="Matplotlib"/></a>
+  <a href="https://plotly.com/" title="Plotly"><img src="https://cdn.simpleicons.org/plotly/3F4F75" width="48" alt="Plotly"/></a>
+  <a href="https://streamlit.io/" title="Streamlit"><img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="48" alt="Streamlit"/></a>
+  <a href="https://ai.google.dev/" title="Google AI"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="48" alt="Google AI"/></a>
+</p>
+
+### 🔧 Tools & Platforms
+
+<p align="center">
+  <a href="https://git-scm.com/" title="Git"><img src="https://skillicons.dev/icons?i=git" width="48" alt="Git"/></a>
+  <a href="https://github.com/" title="GitHub"><img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub"/></a>
+  <a href="https://code.visualstudio.com/" title="VS Code"><img src="https://skillicons.dev/icons?i=vscode" width="48" alt="VS Code"/></a>
+  <a href="https://www.postman.com/" title="Postman"><img src="https://skillicons.dev/icons?i=postman" width="48" alt="Postman"/></a>
 </p>
 
 <p align="center">
-  <a href="https://git-scm.com/" title="Git">
-    <img src="https://cdn.simpleicons.org/git/F05032" width="55" height="55" alt="Git"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/" title="GitHub">
-    <img src="https://cdn.simpleicons.org/github/FFFFFF" width="55" height="55" alt="GitHub"/>
-  </a>&nbsp;&nbsp;&nbsp;
-<a href="https://code.visualstudio.com/" title="Visual Studio Code">
-  <img src="https://skillicons.dev/icons?i=vscode"
-     alt="VS Code" width="55" height="55"></a>
-&nbsp;&nbsp;&nbsp;
-  <a href="https://streamlit.io/" title="Streamlit">
-    <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" width="55" height="55" alt="Streamlit"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://numpy.org/" title="NumPy">
-    <img src="https://cdn.simpleicons.org/numpy/013243" width="55" height="55" alt="NumPy"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://pandas.pydata.org/" title="Pandas">
-    <img src="https://cdn.simpleicons.org/pandas/150458" width="55" height="55" alt="Pandas"/>
-  </a>&nbsp;&nbsp;&nbsp;
-
-<a href="https://matplotlib.org/" title="Matplotlib">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg"
-     alt="Matplotlib" width="55" height="55">
-</a>&nbsp;&nbsp;&nbsp;
-  <a href="https://plotly.com/" title="Plotly">
-    <img src="https://cdn.simpleicons.org/plotly/3F4F75" width="55" height="55" alt="Plotly"/>
-  </a>&nbsp;&nbsp;&nbsp;
-  <a href="https://ai.google.dev/" title="AI & Machine Learning">
-    <img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="55" height="55" alt="AI & Machine Learning"/>
-  </a>
+  <b>Also familiar with:</b> Thunder Client • MongoDB Compass
 </p>
 
-
-**Also familiar with:** Thunder Client and MongoDB Compass.
+---
 
 ## 📚 Currently Learning
 
-- Data Structures and Algorithms using Python.
-- Stronger problem-solving techniques and algorithmic thinking.
-- Backend architecture, API design, and security.
-- Building maintainable and scalable full-stack applications.
+<p align="center">
+  <img src="https://img.shields.io/badge/Data%20Structures%20%26%20Algorithms-Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Backend%20Architecture-Exploring-0891B2?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AI%20%26%20Machine%20Learning-Exploring-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white"/>
+</p>
+
+- Improving problem-solving and algorithmic thinking.
+- Learning efficient data structures and algorithms.
+- Understanding backend architecture and API security.
+- Exploring AI/ML and data-driven applications.
+- Building more maintainable and scalable applications.
+
+---
+
+## 🚀 Featured Work
+
+Explore my repositories to see my projects, experiments, and development journey.
+
+<p align="center">
+  <a href="https://github.com/chaitanyagomaskar25-art?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-View%20Projects-312E81?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
+  </a>
+</p>
+
+<!-- You can add individual project cards here as you select your best repositories. -->
+
+---
 
 ## 📊 GitHub Analytics
 
 <p align="center">
-
+  <img
+    src="https://github-readme-stats.vercel.app/api?username=chaitanyagomaskar25-art&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true"
+    height="180"
+    alt="GitHub statistics"
+  />
   <img
     src="https://streak-stats.demolab.com?user=chaitanyagomaskar25-art&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
     height="180"
+    alt="GitHub contribution streak"
   />
 </p>
 
+<p align="center">
+  <img
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaitanyagomaskar25-art&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+    height="180"
+    alt="Most used programming languages"
+  />
+</p>
 
+### 📈 Contribution Activity
 
-## 🎯 Goals
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=chaitanyagomaskar25-art&theme=tokyo-night&hide_border=true&area=true"
+    width="100%"
+    alt="GitHub contribution activity graph"
+  />
+</p>
 
-- Build useful, real-world applications.
-- Deepen my full-stack development knowledge.
-- Become more confident with Data Structures and Algorithms.
+---
+
+## 🎯 Goals & Vision
+
+- Build useful applications that solve real-world problems.
+- Become stronger in full-stack development.
+- Improve problem-solving skills through DSA.
 - Contribute to open-source projects.
-- Learn from other developers and collaborate on interesting ideas.
+- Explore AI/ML and build practical intelligent applications.
+- Collaborate, experiment, and grow as a developer.
 
-## 🤝 Let's Connect
+---
+
+## 🤝 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/chaitanya-gomaskar-347189361/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" />
-  </a>
   <a href="https://github.com/chaitanyagomaskar25-art">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+  <a href="https://www.linkedin.com/in/chaitanya-gomaskar-347189361/">
+    <img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,50:6D28D9,100:0891B2&height=120&section=footer" alt="Purple and blue footer banner" width="100%" />
+  <i>Thanks for visiting my profile! Let's connect, collaborate, and build something meaningful.</i>
 </p>
 
-<p align="center"><i>Keep building. Keep learning. Keep growing. 🚀</i></p>
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:312E81,100:020617&height=120&section=footer"
+    width="100%"
+    alt="Profile footer"
+  />
+</p>
+
+<p align="center">
+  <b>Keep Building. Keep Learning. Keep Growing. 🚀</b>
+</p>
