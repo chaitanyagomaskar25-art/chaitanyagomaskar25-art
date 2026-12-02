@@ -28,9 +28,7 @@
 
 <p align="center">
   <a href="#about">ABOUT</a> •
-  <a href="#expertise">EXPERTISE</a> •
   <a href="#technology">TECHNOLOGY</a> •
-  <a href="#projects">PROJECTS</a> •
   <a href="#analytics">ANALYTICS</a> •
   <a href="#contact">CONTACT</a>
 </p>
@@ -128,28 +126,6 @@ I enjoy understanding how products work from end to end — from designing respo
   <sub>Also familiar with Thunder Client and MongoDB Compass.</sub>
 </p>
 
----
-
-<a id="projects"></a>
-
-## Selected Projects
-
-I believe practical projects are one of the best ways to develop engineering skills.
-
-<p align="center">
-  <a href="https://github.com/chaitanyagomaskar25-art?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20MY%20PROJECTS-View%20Repositories-123B55?style=for-the-badge&logo=github&logoColor=white" alt="Explore repositories"/>
-  </a>
-</p>
-
-<!-- Add your strongest projects here.
-For each project, include:
-1. Project name
-2. What problem it solves
-3. Technologies used
-4. Repository link
-5. Live demo link, if available
--->
 
 ---
 
