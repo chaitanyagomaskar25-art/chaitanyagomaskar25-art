@@ -3,7 +3,7 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:080D1B,50:101F3D,100:123B55&text=CHAITANYA%20GOMASKAR&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%7C%20STUDENT%20DEVELOPER&descSize=15&descColor=9EC5D8&descAlignY=64&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:080D1B,50:101F3D,100:123B55&text=CHAITANYA%20GOMASKAR&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%7C%20STUDENT%20&descSize=15&descColor=9EC5D8&descAlignY=64&animation=fadeIn"
     width="100%"
     alt="Chaitanya Gomaskar"
   />
