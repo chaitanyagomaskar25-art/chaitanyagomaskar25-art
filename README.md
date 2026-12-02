@@ -13,11 +13,46 @@
 </p>
 
 
+
+<!-- ANIMATED HEADER -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1220,45:312E81,100:0891B2&text=CHAITANYA%20GOMASKAR&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Building%20Digital%20Experiences%20%7C%20Full-Stack%20Development%20%7C%20AI%2FML&descSize=15&descAlignY=60&animation=twinkling&stroke=38BDF8&strokeWidth=1"
     width="100%"
-    alt="Chaitanya Gomaskar animated banner"
+    src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:020617,35:172554,70:312E81,100:0891B2&text=CHAITANYA%20GOMASKAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20AI%2FML%20ENTHUSIAST&descSize=16&descColor=BAE6FD&descAlignY=58&animation=twinkling&stroke=38BDF8&strokeWidth=1"
+    alt="Chaitanya Gomaskar - Developer Portfolio"
+  />
+</p>
+
+<!-- TYPING ANIMATION -->
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=2500&pause=900&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Modern+Web+Applications;Turning+Ideas+Into+Real+Projects;Exploring+AI%2FML+%26+Data+Science;Learning+DSA+One+Problem+At+A+Time"
+      alt="Typing SVG"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <a href="#about-me"><img src="https://img.shields.io/badge/ABOUT-0B1220?style=for-the-badge&logo=readme&logoColor=38BDF8" /></a>
+  <a href="#tech-stack"><img src="https://img.shields.io/badge/TECH%20STACK-172554?style=for-the-badge&logo=visualstudiocode&logoColor=38BDF8" /></a>
+  <a href="#projects"><img src="https://img.shields.io/badge/PROJECTS-312E81?style=for-the-badge&logo=github&logoColor=FFFFFF" /></a>
+  <a href="#github-analytics"><img src="https://img.shields.io/badge/ANALYTICS-164E63?style=for-the-badge&logo=githubactions&logoColor=FFFFFF" /></a>
+  <a href="#connect"><img src="https://img.shields.io/badge/CONNECT-0E7490?style=for-the-badge&logo=linkedin&logoColor=FFFFFF" /></a>
+</p>
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:312E81,50:38BDF8,100:06B6D4"
+    width="100%"
+    alt=""
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://komarev.com/ghpvc/?username=chaitanyagomaskar25-art&label=PROFILE%20VIEWS&color=0891B2&style=for-the-badge"
+    alt="Profile views"
   />
 </p>
 
