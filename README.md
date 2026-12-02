@@ -87,45 +87,96 @@ I enjoy understanding how products work from end to end — from designing respo
 
 <a id="technology"></a>
 
-## Technology & Tools
-
-<p align="center"><b>LANGUAGES</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,html,css&theme=dark" alt="Python JavaScript HTML CSS"/>
-</p>
-
-<p align="center"><b>FRONTEND</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark" alt="React Tailwind CSS"/>
-</p>
-
-<p align="center"><b>BACKEND & DATABASES</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" alt="Node Express MongoDB MySQL"/>
-</p>
-
-<p align="center"><b>DATA SCIENCE & VISUALIZATION</b></p>
-<p align="center">
-  <img src="https://cdn.simpleicons.org/numpy/4DABCF" height="42" alt="NumPy"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/pandas/9B8AFB" height="42" alt="Pandas"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/plotly/8CA6D9" height="42" alt="Plotly"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="42" alt="Streamlit" title="streamlit"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="42" alt="Matplotlib"/>
-</p>
-
-<p align="center"><b>DEVELOPMENT TOOLS</b></p>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" alt="Git GitHub VS Code Postman"/>
-</p>
+## ⚡ Technology & Skills
 
 <p align="center">
-  <sub>Also familiar with Thunder Client and MongoDB Compass.</sub>
+  <i>Technologies I use to build, develop, analyze, and experiment.</i>
 </p>
 
+<!-- SKILL CATEGORIES -->
+
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <h3>💻 Programming Languages</h3>
+      <img src="https://skillicons.dev/icons?i=python,javascript,html,css&theme=dark"
+           title="Python, JavaScript, HTML5, CSS3"
+           alt="Programming Languages"/>
+      <br/>
+      <sub>Writing clean code and building logic</sub>
+    </td>
+    <td align="center" width="50%">
+      <h3>🎨 Frontend Development</h3>
+      <img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark"
+           title="React.js, Tailwind CSS"
+           alt="Frontend Technologies"/>
+      <br/>
+      <sub>Building responsive and modern interfaces</sub>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="50%">
+      <h3>⚙️ Backend & Databases</h3>
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"
+           title="Node.js, Express.js, MongoDB, MySQL"
+           alt="Backend and Database Technologies"/>
+      <br/>
+      <sub>Developing APIs and managing data</sub>
+    </td>
+    <td align="center" width="50%">
+      <h3>📊 Data Science & Visualization</h3>
+      <img src="https://cdn.simpleicons.org/numpy/4DABCF" height="38" title="NumPy" alt="NumPy"/>
+      &nbsp;
+      <img src="https://cdn.simpleicons.org/pandas/9B8AFB" height="38" title="Pandas" alt="Pandas"/>
+      &nbsp;
+      <img src="https://cdn.simpleicons.org/plotly/8CA6D9" height="38" title="Plotly" alt="Plotly"/>
+      &nbsp;
+      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="38" title="Streamlit" alt="Streamlit"/>
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="38" title="Matplotlib" alt="Matplotlib"/>
+      <br/>
+      <sub>Exploring data, insights, and visual storytelling</sub>
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center" width="50%">
+      <h3>🛠️ Developer Tools</h3>
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"
+           title="Git, GitHub, VS Code, Postman"
+           alt="Developer Tools"/>
+      <br/>
+      <sub>Version control, development, and API testing</sub>
+    </td>
+    <td align="center" width="50%">
+      <h3>🧠 Currently Exploring</h3>
+      <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark"
+           title="TensorFlow and PyTorch — exploring AI and ML"
+           alt="AI and Machine Learning"/>
+      <br/>
+      <sub>Learning AI/ML concepts and practical applications</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🚀 My Development Focus
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FULL--STACK-Development-123B55?style=for-the-badge&logo=code&logoColor=67D5E8"/>
+  <img src="https://img.shields.io/badge/DATA-Analysis-123B55?style=for-the-badge&logo=databricks&logoColor=67D5E8"/>
+  <img src="https://img.shields.io/badge/AI%2FML-Exploration-123B55?style=for-the-badge&logo=googlecolab&logoColor=67D5E8"/>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=900&color=67D5E8&center=true&vCenter=true&width=550&lines=Building+with+React+%26+Node.js;Turning+ideas+into+working+applications;Exploring+Data+Science+%26+AI%2FML;Learning+DSA+with+Python" alt="Development focus animation"/>
+</p>
+
+<p align="center">
+  <sub>⚡ Always learning. Always building. Always improving.</sub>
+</p>
 
 ---
 
