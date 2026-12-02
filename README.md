@@ -189,13 +189,15 @@ I enjoy understanding how products work from end to end — from designing respo
 
 <!-- ==================== PROFILE FOOTER ==================== -->
 
+
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:080D1B,45:123B55,100:0E7490&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&height=180&section=footer&color=0:080D1B,45:123B55,100:0E7490&text=THANK%20YOU%20FOR%20VISITING!&fontSize=30&fontColor=FFFFFF&fontAlignY=65&animation=twinkling"
     width="100%"
-    alt="Animated profile footer"
+    alt="Thank you for visiting my GitHub profile"
   />
 </p>
+
 
 <p align="center">
   <a href="#top">
