@@ -13,7 +13,11 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:312E81,50:6D28D9,100:0891B2&text=CHAITANYA&fontColor=ffffff&fontSize=52&fontAlignY=40&animation=twinkling" alt="Purple and blue animated profile banner" width="100%" />
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0F172A,45:312E81,100:0E7490&text=CHAITANYA&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=STUDENT%20DEVELOPER%20%7C%20FULL-STACK%20%7C%20AI%2FML&descSize=17&descAlignY=58&animation=fadeIn&section=header"
+    alt="Chaitanya - Student Developer profile banner"
+    width="100%"
+  />
 </p>
 
 <p align="center">
