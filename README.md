@@ -12,13 +12,15 @@
   />
 </p>
 
+
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:0F172A,45:312E81,100:0E7490&text=CHAITANYA&fontColor=FFFFFF&fontSize=54&fontAlignY=38&desc=STUDENT%20DEVELOPER%20%7C%20FULL-STACK%20%7C%20AI%2FML&descSize=17&descAlignY=58&animation=fadeIn&section=header"
-    alt="Chaitanya - Student Developer profile banner"
+    src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:0B1220,50:172554,100:1E3A5F&text=CHAITANYA%20GOMASKAR&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=SOFTWARE%20DEVELOPER%20%7C%20FULL-STACK%20DEVELOPMENT%20%7C%20AI%2FML&descSize=14&descAlignY=62&descColor=B8C7DC&animation=fadeIn"
+    alt="Chaitanya Gomaskar - Software Developer"
     width="100%"
   />
 </p>
+
 
 <p align="center">
   <a href="https://github.com/chaitanyagomaskar25-art">
