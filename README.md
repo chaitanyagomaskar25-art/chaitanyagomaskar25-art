@@ -149,9 +149,8 @@ I enjoy understanding how products work from end to end — from designing respo
 ## GitHub Analytics
 
 <p align="center">
-  
   <img
-    width="49%"
+    width="55%"
     src="https://streak-stats.demolab.com?user=chaitanyagomaskar25-art&theme=transparent&hide_border=true&ring=67D5E8&fire=67D5E8&currStreakLabel=67D5E8"
     alt="GitHub contribution streak"
   />
