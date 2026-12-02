@@ -112,7 +112,7 @@ I enjoy understanding how products work from end to end — from designing respo
   &nbsp;&nbsp;
   <img src="https://cdn.simpleicons.org/plotly/8CA6D9" height="42" alt="Plotly"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="42" alt="Streamlit"/>
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="42" alt="Streamlit" title="streamlit"/>
   &nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="42" alt="Matplotlib"/>
 </p>
@@ -149,31 +149,11 @@ I enjoy understanding how products work from end to end — from designing respo
 ## GitHub Analytics
 
 <p align="center">
-  <img
-    width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=chaitanyagomaskar25-art&show_icons=true&theme=transparent&hide_border=true&title_color=67D5E8&icon_color=67D5E8&text_color=9CAFC4&rank_icon=github"
-    alt="GitHub statistics"
-  />
+  
   <img
     width="49%"
     src="https://streak-stats.demolab.com?user=chaitanyagomaskar25-art&theme=transparent&hide_border=true&ring=67D5E8&fire=67D5E8&currStreakLabel=67D5E8"
     alt="GitHub contribution streak"
-  />
-</p>
-
-<p align="center">
-  <img
-    width="55%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=chaitanyagomaskar25-art&layout=compact&theme=transparent&hide_border=true&title_color=67D5E8&text_color=9CAFC4"
-    alt="Most used programming languages"
-  />
-</p>
-
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=chaitanyagomaskar25-art&bg_color=00000000&color=67D5E8&line=387C92&point=FFFFFF&area=true&hide_border=true"
-    width="100%"
-    alt="Contribution activity graph"
   />
 </p>
 
@@ -207,14 +187,29 @@ I enjoy understanding how products work from end to end — from designing respo
   <sub>Open to learning, collaboration, and building meaningful things.</sub>
 </p>
 
+<!-- ==================== PROFILE FOOTER ==================== -->
+
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:123B55,50:101F3D,100:080D1B"
+    src="https://capsule-render.vercel.app/api?type=waving&height=150&section=footer&color=0:080D1B,45:123B55,100:0E7490&animation=fadeIn"
     width="100%"
-    alt="Footer"
+    alt="Animated profile footer"
   />
 </p>
 
 <p align="center">
-  <b>BUILD • LEARN • CREATE • REPEAT</b>
+  <a href="#top">
+    <img
+      src="https://img.shields.io/badge/↑%20BACK%20TO%20TOP-123B55?style=for-the-badge&logoColor=white"
+      alt="Back to top"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <b>BUILD WITH PURPOSE. LEARN WITH CURIOSITY. GROW WITH CONSISTENCY.</b>
+</p>
+
+<p align="center">
+  <sub>Thanks for visiting my profile — let's build something meaningful.</sub>
 </p>
