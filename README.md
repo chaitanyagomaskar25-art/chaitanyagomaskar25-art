@@ -4,8 +4,12 @@
 
 <h3 align="center">Full-Stack Developer | React.js Developer | Student Developer</h3>
 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Full-Stack+Web+Developer;React.js+%7C+Node.js+%7C+MongoDB;Learning+DSA+with+Python;Always+Learning+and+Building" alt="Animated typing introduction" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&duration=2800&pause=1100&color=8B5CF6&center=true&vCenter=true&repeat=true&width=750&height=60&lines=Full-Stack+Developer+%7C+Building+Digital+Experiences;React.js+%E2%80%A2+Node.js+%E2%80%A2+Express.js+%E2%80%A2+MongoDB;Turning+Ideas+Into+Scalable+Solutions;Exploring+Data+Structures+%26+Algorithms+with+Python;Learning.+Building.+Improving.+Every+Day."
+    alt="Full-stack developer animated introduction"
+  />
 </p>
 
 <p align="center">
