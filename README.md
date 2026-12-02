@@ -15,10 +15,19 @@
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:0B1220,50:172554,100:1E3A5F&text=CHAITANYA%20GOMASKAR&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=SOFTWARE%20DEVELOPER%20%7C%20FULL-STACK%20DEVELOPMENT%20%7C%20AI%2FML&descSize=14&descAlignY=62&descColor=B8C7DC&animation=fadeIn"
-    alt="Chaitanya Gomaskar - Software Developer"
+    src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1220,45:312E81,100:0891B2&text=CHAITANYA%20GOMASKAR&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Building%20Digital%20Experiences%20%7C%20Full-Stack%20Development%20%7C%20AI%2FML&descSize=15&descAlignY=60&animation=twinkling&stroke=38BDF8&strokeWidth=1"
     width="100%"
+    alt="Chaitanya Gomaskar animated banner"
   />
+</p>
+
+<p align="center">
+  <a href="https://github.com/chaitanyagomaskar25-art" title="Explore my GitHub projects">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20Projects-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/chaitanya-gomaskar-347189361/" title="Connect with me on LinkedIn">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+  </a>
 </p>
 
 
