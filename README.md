@@ -1,13 +1,22 @@
 
 <!-- ==================== HERO SECTION ==================== -->
 
+
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:080D1B,50:101F3D,100:123B55&text=CHAITANYA%20GOMASKAR&fontSize=48&fontColor=FFFFFF&fontAlignY=42&desc=FULL-STACK%20DEVELOPER%20%7C%20STUDENT%20&descSize=15&descColor=9EC5D8&descAlignY=64&animation=fadeIn"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,35:102A43,70:123B55,100:0E7490&height=250&section=header&text=CHAITANYA%20GOMASKAR&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=FULL-STACK%20DEVELOPER%20%7C%20STUDENT%20DEVELOPER&descSize=16&descColor=9EC5D8&descAlignY=58&animation=fadeIn&stroke=67D5E8&strokeWidth=1"
     width="100%"
-    alt="Chaitanya Gomaskar"
+    alt="Chaitanya Gomaskar — Full-Stack Developer"
   />
 </p>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=900&color=67D5E8&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Digital+Experiences;Full-Stack+Development+%7C+Problem+Solving;Exploring+Data+Science+%26+AI%2FML;Learning+Something+New+Every+Day"
+    alt="Developer introduction animation"
+  />
+</p>
+
 
 <p align="center">
   <img
