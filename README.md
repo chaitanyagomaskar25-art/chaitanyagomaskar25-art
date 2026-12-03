@@ -48,80 +48,85 @@
 
 ---
 
+
 <a id="interests"></a>
 
-## 🎯 Areas of Interest
+<!-- ================= AREAS OF INTEREST ================= -->
 
-<p align="center">
-  <i>Exploring technologies, solving problems, and building meaningful digital experiences.</i>
+<h2 align="left">Areas of Interest<span> · </span></h2>
+
+<p align="left">
+  <sub>WHAT I ENJOY EXPLORING AND BUILDING</sub>
 </p>
 
-<table align="center">
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>🌐 Full-Stack Development</h3>
-      <img src="https://skillicons.dev/icons?i=react,nodejs&theme=dark"
-           alt="React and Node.js"
-           title="React and Node.js"/>
-      <p>
-        Building end-to-end web applications with responsive interfaces,
-        REST APIs, and database integration.
-      </p>
-      <a href="#technology">
-        <img src="https://img.shields.io/badge/Explore-My%20Tech%20Stack-123B55?style=flat-square&logo=github&logoColor=67D5E8"/>
-      </a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>⚙️ Backend Engineering</h3>
-      <img src="https://skillicons.dev/icons?i=express,mongodb&theme=dark"
-           alt="Express and MongoDB"
-           title="Express and MongoDB"/>
-      <p>
-        Exploring server-side architecture, authentication,
-        API development, and reliable data management.
-      </p>
-      <a href="#technology">
-        <img src="https://img.shields.io/badge/Explore-Backend%20Tools-123B55?style=flat-square&logo=server&logoColor=67D5E8"/>
-      </a>
-    </td>
-  </tr>
+<p align="left">
+  I’m interested in using technology to solve problems, build useful
+  applications, and continuously improve my development skills.
+</p>
 
-  <tr>
-    <td width="50%" valign="top" align="center">
-      <h3>🤖 Data Science & AI/ML</h3>
-      <img src="https://skillicons.dev/icons?i=python&theme=dark"
-           alt="Python"
-           title="Python"/>
-      <p>
-        Exploring data processing, visualization,
-        machine learning concepts, and intelligent applications.
-      </p>
-      <a href="#technology">
-        <img src="https://img.shields.io/badge/Explore-Data%20Technologies-123B55?style=flat-square&logo=python&logoColor=67D5E8"/>
-      </a>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <h3>🧩 Problem Solving</h3>
-      <img src="https://skillicons.dev/icons?i=python&theme=dark"
-           alt="Python"
-           title="Python"/>
-      <p>
-        Strengthening logical thinking, data structures,
-        algorithms, and programming fundamentals.
-      </p>
-      <a href="#technology">
-        <img src="https://img.shields.io/badge/Explore-Programming-123B55?style=flat-square&logo=python&logoColor=67D5E8"/>
-      </a>
-    </td>
-  </tr>
-</table>
+<br/>
+
+<h3>01 &nbsp; Full-Stack Development</h3>
+
+<p>
+  Building complete web applications — from clean, responsive interfaces
+  to backend APIs and database integration.
+</p>
+
+<p>
+  <sub>REACT.JS &nbsp; / &nbsp; NODE.JS &nbsp; / &nbsp; EXPRESS.JS</sub>
+</p>
+
+<hr/>
+
+<h3>02 &nbsp; Backend Engineering</h3>
+
+<p>
+  Exploring server-side development, application architecture,
+  authentication, API design, and database management.
+</p>
+
+<p>
+  <sub>NODE.JS &nbsp; / &nbsp; EXPRESS.JS &nbsp; / &nbsp; MONGODB &nbsp; / &nbsp; SQL</sub>
+</p>
+
+<hr/>
+
+<h3>03 &nbsp; Data Science & AI/ML</h3>
+
+<p>
+  Learning how to work with data, discover useful insights,
+  create visualizations, and explore intelligent applications.
+</p>
+
+<p>
+  <sub>PYTHON &nbsp; / &nbsp; NUMPY &nbsp; / &nbsp; PANDAS &nbsp; / &nbsp; DATA VISUALIZATION</sub>
+</p>
+
+<hr/>
+
+<h3>04 &nbsp; Problem Solving</h3>
+
+<p>
+  Improving logical thinking and programming fundamentals
+  through data structures, algorithms, and practical coding.
+</p>
+
+<p>
+  <sub>PYTHON &nbsp; / &nbsp; DATA STRUCTURES &nbsp; / &nbsp; ALGORITHMS</sub>
+</p>
+
+<br/>
 
 <p align="center">
   <img
     src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=1000&color=67D5E8&center=true&vCenter=true&width=600&lines=Curiosity+drives+innovation.;Every+problem+is+a+chance+to+learn.;Building+today.+Improving+every+day."
-    alt="Areas of interest animation"
+    alt="Learning and building"
   />
 </p>
+
+<!-- =============== END AREAS OF INTEREST =============== -->
+
 
 
 <a id="technology"></a>
