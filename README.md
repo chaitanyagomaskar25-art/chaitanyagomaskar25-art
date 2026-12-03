@@ -63,13 +63,17 @@
   <tr>
     <td align="center" width="50%">
       <h3>💻 Programming Languages</h3>
-      <img src="https://skillicons.dev/icons?i=python,javascript,html,css&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=python,javascript,html,css&theme=dark"
+           title="Python, JavaScript, HTML5, CSS3"
+           alt="Python, JavaScript, HTML5, CSS3"/>
       <br/><br/>
       <sub>Building logic, writing clean code, and developing web applications.</sub>
     </td>
     <td align="center" width="50%">
       <h3>🎨 Frontend Development</h3>
-      <img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark"
+           title="React.js, Tailwind CSS"
+           alt="React.js, Tailwind CSS"/>
       <br/><br/>
       <sub>Creating responsive, interactive, and user-friendly interfaces.</sub>
     </td>
@@ -78,15 +82,28 @@
   <tr>
     <td align="center" width="50%">
       <h3>⚙️ Backend & Databases</h3>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"
+           title="Node.js, Express.js, MongoDB, MySQL"
+           alt="Node.js, Express.js, MongoDB, MySQL"/>
       <br/><br/>
       <sub>Developing REST APIs, server-side applications, and database solutions.</sub>
     </td>
     <td align="center" width="50%">
       <h3>📊 Data Science & Visualization</h3>
-      <img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib&theme=dark" />
-      <img src="https://cdn.simpleicons.org/plotly/3F4F75" height="48" />
-      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="48" />
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg"
+           height="42" title="NumPy" alt="NumPy"/>
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg"
+           height="42" title="Pandas" alt="Pandas"/>
+      &nbsp;
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg"
+           height="42" title="Matplotlib" alt="Matplotlib"/>
+      &nbsp;
+      <img src="https://cdn.simpleicons.org/plotly/3F4F75"
+           height="42" title="Plotly" alt="Plotly"/>
+      &nbsp;
+      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B"
+           height="42" title="Streamlit" alt="Streamlit"/>
       <br/><br/>
       <sub>Analyzing data, discovering insights, and creating meaningful visualizations.</sub>
     </td>
@@ -95,13 +112,17 @@
   <tr>
     <td align="center" width="50%">
       <h3>🛠️ Developer Tools</h3>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"
+           title="Git, GitHub, VS Code, Postman"
+           alt="Git, GitHub, VS Code, Postman"/>
       <br/><br/>
       <sub>Version control, collaborative development, debugging, and API testing.</sub>
     </td>
     <td align="center" width="50%">
       <h3>🧠 AI & Machine Learning</h3>
-      <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" />
+      <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark"
+           title="TensorFlow, PyTorch"
+           alt="TensorFlow, PyTorch"/>
       <br/><br/>
       <sub>Exploring intelligent systems, machine learning, and AI-powered applications.</sub>
     </td>
