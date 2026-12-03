@@ -59,31 +59,81 @@ I enjoy understanding how products work from end to end — from designing respo
 
 <a id="expertise"></a>
 
-## Areas of Interest
 
-<table>
+<a id="interests"></a>
+
+## 🎯 Areas of Interest
+
+<p align="center">
+  <i>Exploring technologies, solving problems, and building meaningful digital experiences.</i>
+</p>
+
+<table align="center">
   <tr>
-    <td width="50%" valign="top">
-      <h3>◈ Full-Stack Development</h3>
-      Building end-to-end web applications, REST APIs, database integrations, and responsive interfaces.
+    <td width="50%" valign="top" align="center">
+      <h3>🌐 Full-Stack Development</h3>
+      <img src="https://skillicons.dev/icons?i=react,nodejs&theme=dark"
+           alt="React and Node.js"
+           title="React and Node.js"/>
+      <p>
+        Building end-to-end web applications with responsive interfaces,
+        REST APIs, and database integration.
+      </p>
+      <a href="#technology">
+        <img src="https://img.shields.io/badge/Explore-My%20Tech%20Stack-123B55?style=flat-square&logo=github&logoColor=67D5E8"/>
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3>◈ Backend Engineering</h3>
-      Exploring server-side development, authentication, API architecture, and application logic.
+    <td width="50%" valign="top" align="center">
+      <h3>⚙️ Backend Engineering</h3>
+      <img src="https://skillicons.dev/icons?i=express,mongodb&theme=dark"
+           alt="Express and MongoDB"
+           title="Express and MongoDB"/>
+      <p>
+        Exploring server-side architecture, authentication,
+        API development, and reliable data management.
+      </p>
+      <a href="#technology">
+        <img src="https://img.shields.io/badge/Explore-Backend%20Tools-123B55?style=flat-square&logo=server&logoColor=67D5E8"/>
+      </a>
     </td>
   </tr>
+
   <tr>
-    <td width="50%" valign="top">
-      <h3>◈ Data & AI/ML</h3>
-      Exploring data processing, visualization, and intelligent application development.
+    <td width="50%" valign="top" align="center">
+      <h3>🤖 Data Science & AI/ML</h3>
+      <img src="https://skillicons.dev/icons?i=python&theme=dark"
+           alt="Python"
+           title="Python"/>
+      <p>
+        Exploring data processing, visualization,
+        machine learning concepts, and intelligent applications.
+      </p>
+      <a href="#technology">
+        <img src="https://img.shields.io/badge/Explore-Data%20Technologies-123B55?style=flat-square&logo=python&logoColor=67D5E8"/>
+      </a>
     </td>
-    <td width="50%" valign="top">
-      <h3>◈ Problem Solving</h3>
-      Strengthening algorithmic thinking and programming fundamentals with Python.
+    <td width="50%" valign="top" align="center">
+      <h3>🧩 Problem Solving</h3>
+      <img src="https://skillicons.dev/icons?i=python&theme=dark"
+           alt="Python"
+           title="Python"/>
+      <p>
+        Strengthening logical thinking, data structures,
+        algorithms, and programming fundamentals.
+      </p>
+      <a href="#technology">
+        <img src="https://img.shields.io/badge/Explore-Programming-123B55?style=flat-square&logo=python&logoColor=67D5E8"/>
+      </a>
     </td>
   </tr>
 </table>
 
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=1000&color=67D5E8&center=true&vCenter=true&width=600&lines=Curiosity+drives+innovation.;Every+problem+is+a+chance+to+learn.;Building+today.+Improving+every+day."
+    alt="Areas of interest animation"
+  />
+</p>
 ---
 
 <a id="technology"></a>
