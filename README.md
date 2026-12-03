@@ -36,52 +36,111 @@
 
 ---
 
+
+<!-- ================= ABOUT ME ================= -->
+
 <a id="about"></a>
 
-## About Me
+<p align="left">
+  <sup>01 &nbsp;/&nbsp; THE DEVELOPER BEHIND THE CODE</sup>
+</p>
+
+<h1 align="left">
+  Hey, I'm Chaitanya.<br/>
+  <span> I build things for the web.</span>
+</h1>
 
 <p align="left">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=67D5E8&vCenter=true&width=600&lines=Hey%2C+I'm+Chaitanya+Gomaskar.;Developer+by+curiosity.+Builder+by+passion.;Always+learning.+Always+creating."
-    alt="Animated introduction"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=67D5E8&vCenter=true&width=550&lines=Student+Developer;Full-Stack+Development+Enthusiast;Problem+Solver+%7C+Lifelong+Learner"
+    alt="Developer roles"
   />
 </p>
 
-### Turning ideas into digital experiences.
-
-I'm a student developer who enjoys building modern web applications, exploring new technologies, and solving problems through code.
-
-My journey revolves around understanding how software works — from creating intuitive user interfaces to developing backend systems, designing APIs, and connecting databases.
-
-I enjoy taking an idea, breaking it down, and turning it into something functional.
-
----
-
-**WHAT I WORK ON**
-
-- **Web Development** — Building responsive applications with React.js and Tailwind CSS.
-- **Backend Development** — Creating REST APIs and server-side functionality with Node.js and Express.js.
-- **Databases** — Working with MongoDB and SQL to manage and structure application data.
-- **Data & AI/ML** — Exploring Python, data analysis, visualization, and machine learning concepts.
-- **Problem Solving** — Practising Data Structures and Algorithms to develop stronger programming fundamentals.
-
----
-
-**CURRENTLY GROWING IN**
-
-`Full-Stack Development` &nbsp; `Backend Engineering` &nbsp; `Python` &nbsp; `DSA` &nbsp; `AI/ML`
-
 <p align="left">
-  <a href="#projects">Explore my projects ↗</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#technology">Explore my technologies ↗</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="#contact">Get in touch ↗</a>
+  I'm a student developer driven by curiosity and a passion for technology.
+  I enjoy transforming ideas into functional applications and understanding
+  the engineering behind every feature — from the interface people interact
+  with to the systems that power it.
 </p>
 
 <p align="left">
-  <sub>— Curious mind. Practical learner. Continuous builder.</sub>
+  My approach is simple: <b>learn by building, improve through experimentation,
+  and grow by solving real problems.</b>
 </p>
+
+<br/>
+
+<p align="left">
+  <sup>WHAT I'M INTERESTED IN</sup>
+</p>
+
+<h3>01 &nbsp; Full-Stack Engineering</h3>
+<p>
+  Creating responsive web experiences and connecting frontend interfaces
+  with backend services, APIs, and databases.
+</p>
+<p>
+  <sub>React.js &nbsp; / &nbsp; Node.js &nbsp; / &nbsp; Express.js &nbsp; / &nbsp; MongoDB</sub>
+</p>
+
+<hr/>
+
+<h3>02 &nbsp; Backend & Systems</h3>
+<p>
+  Understanding application architecture, server-side logic,
+  API design, authentication, and data management.
+</p>
+<p>
+  <sub>REST APIs &nbsp; / &nbsp; SQL &nbsp; / &nbsp; Database Design</sub>
+</p>
+
+<hr/>
+
+<h3>03 &nbsp; Data & Intelligent Technologies</h3>
+<p>
+  Exploring how data can reveal insights and how AI/ML can
+  contribute to practical applications.
+</p>
+<p>
+  <sub>Python &nbsp; / &nbsp; NumPy &nbsp; / &nbsp; Pandas &nbsp; / &nbsp; Data Visualization</sub>
+</p>
+
+<hr/>
+
+<h3>04 &nbsp; Problem Solving</h3>
+<p>
+  Strengthening programming fundamentals and algorithmic thinking
+  through consistent practice.
+</p>
+<p>
+  <sub>Python &nbsp; / &nbsp; Data Structures &nbsp; / &nbsp; Algorithms</sub>
+</p>
+
+<br/>
+
+<p align="left">
+  <sup>CURRENTLY FOCUSED ON</sup>
+</p>
+
+<h3>Becoming a better engineer, one project at a time.</h3>
+
+<p align="left">
+  <a href="#projects">VIEW MY WORK ↗</a>
+  &nbsp;&nbsp;&nbsp; / &nbsp;&nbsp;&nbsp;
+  <a href="#technology">TECH STACK ↗</a>
+  &nbsp;&nbsp;&nbsp; / &nbsp;&nbsp;&nbsp;
+  <a href="#contact">CONTACT ↗</a>
+</p>
+
+<br/>
+
+<p align="left">
+  <sub>DESIGNING WITH PURPOSE. DEVELOPING WITH CURIOSITY.</sub>
+</p>
+
+<!-- =============== END ABOUT ME =============== -->
+
 
 ---
 
