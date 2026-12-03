@@ -48,179 +48,129 @@
 
 ---
 
+<a id="technology"></a>
 
-<a id="interests"></a>
+<!-- ================= TECHNOLOGY & SKILLS ================= -->
 
-<!-- ================= AREAS OF INTEREST ================= -->
-
-<h2 align="left">Areas of Interest<span> · </span></h2>
+<h2 align="left">Technology & Skills <span>⚡</span></h2>
 
 <p align="left">
-  <sub>WHAT I ENJOY EXPLORING AND BUILDING</sub>
+  <sub>MY TOOLKIT FOR BUILDING, DEVELOPING & EXPLORING</sub>
 </p>
 
 <p align="left">
-  I’m interested in using technology to solve problems, build useful
-  applications, and continuously improve my development skills.
+  A collection of technologies and tools I work with,
+  use in projects, and continue to explore.
 </p>
 
 <br/>
 
-<h3>01 &nbsp; Full-Stack Development</h3>
+<!-- 01 PROGRAMMING -->
+
+<h3>01 &nbsp; Programming Languages</h3>
 
 <p>
-  Building complete web applications — from clean, responsive interfaces
-  to backend APIs and database integration.
+  <img src="https://skillicons.dev/icons?i=python,javascript,html,css&theme=dark"
+       alt="Python, JavaScript, HTML and CSS"/>
 </p>
 
 <p>
-  <sub>REACT.JS &nbsp; / &nbsp; NODE.JS &nbsp; / &nbsp; EXPRESS.JS</sub>
-</p>
-
-<hr/>
-
-<h3>02 &nbsp; Backend Engineering</h3>
-
-<p>
-  Exploring server-side development, application architecture,
-  authentication, API design, and database management.
-</p>
-
-<p>
-  <sub>NODE.JS &nbsp; / &nbsp; EXPRESS.JS &nbsp; / &nbsp; MONGODB &nbsp; / &nbsp; SQL</sub>
+  <sub>Programming fundamentals, web technologies, and application logic.</sub>
 </p>
 
 <hr/>
 
-<h3>03 &nbsp; Data Science & AI/ML</h3>
+<!-- 02 FRONTEND -->
+
+<h3>02 &nbsp; Frontend Development</h3>
 
 <p>
-  Learning how to work with data, discover useful insights,
-  create visualizations, and explore intelligent applications.
+  <img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark"
+       alt="React and Tailwind CSS"/>
 </p>
 
 <p>
-  <sub>PYTHON &nbsp; / &nbsp; NUMPY &nbsp; / &nbsp; PANDAS &nbsp; / &nbsp; DATA VISUALIZATION</sub>
+  <sub>Building responsive interfaces and user-friendly web experiences.</sub>
 </p>
 
 <hr/>
 
-<h3>04 &nbsp; Problem Solving</h3>
+<!-- 03 BACKEND -->
+
+<h3>03 &nbsp; Backend & Databases</h3>
 
 <p>
-  Improving logical thinking and programming fundamentals
-  through data structures, algorithms, and practical coding.
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"
+       alt="Node.js, Express, MongoDB and MySQL"/>
 </p>
 
 <p>
-  <sub>PYTHON &nbsp; / &nbsp; DATA STRUCTURES &nbsp; / &nbsp; ALGORITHMS</sub>
+  <sub>Server-side development, REST APIs, and database management.</sub>
+</p>
+
+<hr/>
+
+<!-- 04 DATA SCIENCE -->
+
+<h3>04 &nbsp; Data Science & Visualization</h3>
+
+<p>
+  <img src="https://cdn.simpleicons.org/numpy/4DABCF" height="38" alt="NumPy" title="NumPy"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/pandas/9B8AFB" height="38" alt="Pandas" title="Pandas"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/plotly/8CA6D9" height="38" alt="Plotly" title="Plotly"/>
+  &nbsp;
+  <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="38" alt="Streamlit" title="Streamlit"/>
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="38" alt="Matplotlib" title="Matplotlib"/>
+</p>
+
+<p>
+  <sub>Working with datasets, analysis, and interactive visualizations.</sub>
+</p>
+
+<hr/>
+
+<!-- 05 DEVELOPER TOOLS -->
+
+<h3>05 &nbsp; Developer Tools</h3>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"
+       alt="Git, GitHub, VS Code and Postman"/>
+</p>
+
+<p>
+  <sub>Code management, development workflows, and API testing.</sub>
+</p>
+
+<hr/>
+
+<!-- 06 CURRENTLY EXPLORING -->
+
+<h3>06 &nbsp; Currently Exploring</h3>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark"
+       alt="TensorFlow and PyTorch"/>
+</p>
+
+<p>
+  <sub>Exploring AI/ML concepts and learning about practical applications.</sub>
 </p>
 
 <br/>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=1000&color=67D5E8&center=true&vCenter=true&width=600&lines=Curiosity+drives+innovation.;Every+problem+is+a+chance+to+learn.;Building+today.+Improving+every+day."
-    alt="Learning and building"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2800&pause=1000&color=67D5E8&center=true&vCenter=true&width=600&lines=Learning+new+technologies.;Turning+ideas+into+working+projects.;Always+building.+Always+learning."
+    alt="Always learning and building"
   />
 </p>
 
-<!-- =============== END AREAS OF INTEREST =============== -->
+<!-- =============== END TECHNOLOGY & SKILLS =============== -->
 
-
-
-<a id="technology"></a>
-
-## ⚡ Technology & Skills
-
-<p align="center">
-  <i>Technologies I use to build, develop, analyze, and experiment.</i>
-</p>
-
-<!-- SKILL CATEGORIES -->
-
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <h3>💻 Programming Languages</h3>
-      <img src="https://skillicons.dev/icons?i=python,javascript,html,css&theme=dark"
-           title="Python, JavaScript, HTML5, CSS3"
-           alt="Programming Languages"/>
-      <br/>
-      <sub>Writing clean code and building logic</sub>
-    </td>
-    <td align="center" width="50%">
-      <h3>🎨 Frontend Development</h3>
-      <img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark"
-           title="React.js, Tailwind CSS"
-           alt="Frontend Technologies"/>
-      <br/>
-      <sub>Building responsive and modern interfaces</sub>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" width="50%">
-      <h3>⚙️ Backend & Databases</h3>
-      <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"
-           title="Node.js, Express.js, MongoDB, MySQL"
-           alt="Backend and Database Technologies"/>
-      <br/>
-      <sub>Developing APIs and managing data</sub>
-    </td>
-    <td align="center" width="50%">
-      <h3>📊 Data Science & Visualization</h3>
-      <img src="https://cdn.simpleicons.org/numpy/4DABCF" height="38" title="NumPy" alt="NumPy"/>
-      &nbsp;
-      <img src="https://cdn.simpleicons.org/pandas/9B8AFB" height="38" title="Pandas" alt="Pandas"/>
-      &nbsp;
-      <img src="https://cdn.simpleicons.org/plotly/8CA6D9" height="38" title="Plotly" alt="Plotly"/>
-      &nbsp;
-      <img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="38" title="Streamlit" alt="Streamlit"/>
-      &nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="38" title="Matplotlib" alt="Matplotlib"/>
-      <br/>
-      <sub>Exploring data, insights, and visual storytelling</sub>
-    </td>
-  </tr>
-
-  <tr>
-    <td align="center" width="50%">
-      <h3>🛠️ Developer Tools</h3>
-      <img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark"
-           title="Git, GitHub, VS Code, Postman"
-           alt="Developer Tools"/>
-      <br/>
-      <sub>Version control, development, and API testing</sub>
-    </td>
-    <td align="center" width="50%">
-      <h3>🧠 Currently Exploring</h3>
-      <img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark"
-           title="TensorFlow and PyTorch — exploring AI and ML"
-           alt="AI and Machine Learning"/>
-      <br/>
-      <sub>Learning AI/ML concepts and practical applications</sub>
-    </td>
-  </tr>
-</table>
-
----
-
-### 🚀 My Development Focus
-
-<p align="center">
-  <img src="https://img.shields.io/badge/FULL--STACK-Development-123B55?style=for-the-badge&logo=code&logoColor=67D5E8"/>
-  <img src="https://img.shields.io/badge/DATA-Analysis-123B55?style=for-the-badge&logo=databricks&logoColor=67D5E8"/>
-  <img src="https://img.shields.io/badge/AI%2FML-Exploration-123B55?style=for-the-badge&logo=googlecolab&logoColor=67D5E8"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2500&pause=900&color=67D5E8&center=true&vCenter=true&width=550&lines=Building+with+React+%26+Node.js;Turning+ideas+into+working+applications;Exploring+Data+Science+%26+AI%2FML;Learning+DSA+with+Python" alt="Development focus animation"/>
-</p>
-
-<p align="center">
-  <sub>⚡ Always learning. Always building. Always improving.</sub>
-</p>
 
 ---
 
