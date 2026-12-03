@@ -46,72 +46,104 @@
 - Aspiring to contribute to meaningful projects, collaborate with developers, and grow as a full-stack developer.
 
 
---- <a id="technology"></a>
+--- 
 
-## ⚡ Technology & Skills
 
-<p align="center">
-  <i>My developer toolkit — technologies I use to build, experiment, analyze, and create.</i>
-</p>
+\<a id="technology">\</a>
 
-<br/>
+\<h2 align="center">⚡ Tech Stack & Expertise\</h2>
 
-<div align="center">
+\<p align="center">
+&#x20; \<i>Turning ideas into applications through code, creativity, and continuous learning.\</i>
+\</p>
 
-### 💻 Programming Languages
-<img src="https://skillicons.dev/icons?i=python,javascript,html,css&theme=dark" />
+\<p align="center">
+&#x20; \<a href="#languages">Languages\</a> \&nbsp;•\&nbsp;
+&#x20; \<a href="#frontend">Frontend\</a> \&nbsp;•\&nbsp;
+&#x20; \<a href="#backend">Backend\</a> \&nbsp;•\&nbsp;
+&#x20; \<a href="#datascience">Data Science\</a> \&nbsp;•\&nbsp;
+&#x20; \<a href="#tools">Tools\</a> \&nbsp;•\&nbsp;
+&#x20; \<a href="#exploring">Exploring\</a>
+\</p>
 
-<br/>
-<sub>Building programming logic, web applications, and interactive experiences</sub>
+---
 
-<br/><br/>
+\<a id="languages">\</a>
 
-### 🎨 Frontend Development
-<img src="https://skillicons.dev/icons?i=react,tailwind&theme=dark" />
+\<h3>💻 01 / Programming Languages\</h3>
 
-<br/>
-<sub>Creating responsive, modern, and user-friendly interfaces</sub>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,javascript,html,css&theme=dark](https://skillicons.dev/icons?i=python,javascript,html,css\&theme=dark)" />
+\</p>
 
-<br/><br/>
+\<sub>Building logic · Writing clean code · Creating web experiences\</sub>
 
-### ⚙️ Backend & Databases
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark" />
+---
 
-<br/>
-<sub>Developing REST APIs, server-side applications, and database solutions</sub>
+\<a id="frontend">\</a>
 
-<br/><br/>
+\<h3>🎨 02 / Frontend Engineering\</h3>
 
-### 📊 Data Science & Visualization
-<img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib,plotly&theme=dark" />
-<img src="https://cdn.simpleicons.org/streamlit/FF4B4B" height="48" />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,tailwind&theme=dark](https://skillicons.dev/icons?i=react,tailwind\&theme=dark)" />
+\</p>
 
-<br/>
-<sub>Working with data analysis, visualization, and extracting meaningful insights</sub>
+\<sub>Responsive interfaces · Component-based development · UI/UX\</sub>
 
-<br/><br/>
+---
 
-### 🛠️ Tools & Development Environment
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark" />
+\<a id="backend">\</a>
 
-<br/>
-<sub>Version control, collaborative development, debugging, and API testing</sub>
+\<h3>⚙️ 03 / Backend & Database Engineering\</h3>
 
-<br/><br/>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql\&theme=dark)" />
+\</p>
 
-### 🧠 Currently Exploring
-<img src="https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark" />
+\<sub>REST APIs · Server-side development · Database management\</sub>
 
-<br/>
-<sub>Exploring Artificial Intelligence, Machine Learning, and intelligent applications</sub>
+---
 
-</div>
+\<a id="datascience">\</a>
 
-<br/>
+\<h3>📊 04 / Data Science & Visualization\</h3>
 
-<p align="center">
-  <i>Always learning. Always building. Always improving. 🚀</i>
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas,matplotlib,plotly,streamlit&theme=dark](https://skillicons.dev/icons?i=numpy,pandas,matplotlib,plotly,streamlit\&theme=dark)" />
+\</p>
+
+\<sub>Data analysis · Visualization · Insights · Data-driven solutions\</sub>
+
+---
+
+\<a id="tools">\</a>
+
+\<h3>🛠️ 05 / Developer Tools\</h3>
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,postman\&theme=dark)" /> \</p>
+
+\<sub>Version control · Collaboration · API testing · Development workflow\</sub>
+
+---
+
+\<a id="exploring">\</a>
+
+\<h3>🧠 06 / Currently Exploring\</h3>
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=tensorflow,pytorch&theme=dark](https://skillicons.dev/icons?i=tensorflow,pytorch\&theme=dark)" /> \</p>
+
+\<sub>Artificial Intelligence · Machine Learning · Intelligent applications\</sub>
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=500&lines=Building+%26+Breaking+Things;Learning+Something+New+Every+Day;Turning+Ideas+Into+Code](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=18\&duration=3000\&pause=800\&color=00F7FF\&center=true\&vCenter=true\&width=500\&lines=Building+%26+Breaking+Things;Learning+Something+New+Every+Day;Turning+Ideas+Into+Code)" />
+\</p>
+
+\<p align="center">
+&#x20; \<b>⚡ BUILD. LEARN. EXPLORE. REPEAT.\</b>
+\</p>
+
 
 ---
 
