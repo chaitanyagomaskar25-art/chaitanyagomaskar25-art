@@ -36,29 +36,94 @@
 
 ---
 
+
 <a id="about"></a>
 
-## About Me
-
-I'm **Chaitanya Gomaskar**, a student developer interested in building modern web applications and exploring emerging technologies.
-
-I enjoy understanding how products work from end to end — from designing responsive interfaces to developing backend services and connecting databases.
-
-- Building full-stack applications and REST APIs.
-- Developing responsive interfaces with React.js and Tailwind CSS.
-- Working with Node.js, Express.js, MongoDB, and SQL.
-- Exploring Python, data science, and AI/ML.
-- Practising Data Structures and Algorithms to strengthen problem-solving.
-- Learning through practical projects, debugging, and collaboration.
+## 👨‍💻 About Me
 
 <p align="center">
-  <i>Curiosity drives me. Consistency develops me. Building defines me.</i>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=67D5E8&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Chaitanya+Gomaskar;Student+Developer+%7C+Full-Stack+Enthusiast;Turning+Ideas+Into+Digital+Experiences"
+    alt="Animated introduction"
+  />
+</p>
+
+<p align="center">
+  I'm a <b>student developer</b> passionate about building modern web applications,
+  exploring emerging technologies, and solving real-world problems through code.
+</p>
+
+<p align="center">
+  I enjoy understanding how software works end to end — from crafting responsive
+  user interfaces to developing backend services, designing APIs, and integrating databases.
 </p>
 
 ---
 
-<a id="expertise"></a>
+### 🚀 What I Do
 
+<table align="center">
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🌐 Web Development</h3>
+      - Build full-stack applications.
+      - Create responsive interfaces with React.js and Tailwind CSS.
+      - Develop REST APIs using Node.js and Express.js.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🗄️ Backend & Databases</h3>
+      - Work with MongoDB and SQL.
+      - Explore API architecture and application logic.
+      - Understand database integration and data management.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📊 Data & Emerging Tech</h3>
+      - Explore Python and data science.
+      - Practise data analysis and visualization.
+      - Learn AI/ML concepts and their applications.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 Continuous Learning</h3>
+      - Practise Data Structures and Algorithms.
+      - Improve problem-solving skills.
+      - Learn through projects, debugging, and collaboration.
+    </td>
+  </tr>
+</table>
+
+---
+
+### 🧭 My Developer Journey
+
+<p align="center">
+  <img src="https://img.shields.io/badge/01-BUILD-123B55?style=for-the-badge&logo=code&logoColor=67D5E8"/>
+  <img src="https://img.shields.io/badge/02-EXPLORE-123B55?style=for-the-badge&logo=github&logoColor=67D5E8"/>
+  <img src="https://img.shields.io/badge/03-LEARN-123B55?style=for-the-badge&logo=bookstack&logoColor=67D5E8"/>
+  <img src="https://img.shields.io/badge/04-IMPROVE-123B55?style=for-the-badge&logo=rocket&logoColor=67D5E8"/>
+</p>
+
+<p align="center">
+  <i>"Curiosity drives me. Consistency develops me. Building defines me."</i>
+</p>
+
+<p align="center">
+  <a href="#technology">
+    <img src="https://img.shields.io/badge/Explore%20My%20Tech%20Stack-123B55?style=for-the-badge&logo=github&logoColor=67D5E8"/>
+  </a>
+  &nbsp;
+  <a href="#projects">
+    <img src="https://img.shields.io/badge/View%20My%20Projects-123B55?style=for-the-badge&logo=github&logoColor=67D5E8"/>
+  </a>
+  &nbsp;
+  <a href="#contact">
+    <img src="https://img.shields.io/badge/Connect%20With%20Me-123B55?style=for-the-badge&logo=linkedin&logoColor=67D5E8"/>
+  </a>
+</p>
+
+
+---
 
 <a id="interests"></a>
 
@@ -134,7 +199,7 @@ I enjoy understanding how products work from end to end — from designing respo
     alt="Areas of interest animation"
   />
 </p>
----
+
 
 <a id="technology"></a>
 
