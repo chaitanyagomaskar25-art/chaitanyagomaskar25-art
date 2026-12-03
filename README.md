@@ -10,13 +10,6 @@
   />
 </p>
 
-<p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=2500&pause=900&color=67D5E8&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Digital+Experiences;Full-Stack+Development+%7C+Problem+Solving;Exploring+Data+Science+%26+AI%2FML;Learning+Something+New+Every+Day"
-    alt="Developer introduction animation"
-  />
-</p>
-
 
 <p align="center">
   <img
