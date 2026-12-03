@@ -18,13 +18,6 @@
 </p>
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=67D5E8&center=true&vCenter=true&width=650&height=40&lines=Building+Web+Applications+That+Matter;Frontend+%E2%80%A2+Backend+%E2%80%A2+Problem+Solving;Exploring+AI%2FML+and+Data+Science;Always+Learning.+Always+Building."
-    alt="Developer introduction"
-  />
-</p>
-
-<p align="center">
   <a href="https://github.com/chaitanyagomaskar25-art">
     <img src="https://img.shields.io/badge/GitHub-Profile-111827?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
   </a>
