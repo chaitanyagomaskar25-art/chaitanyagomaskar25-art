@@ -39,87 +39,71 @@
 
 <a id="about"></a>
 
-## 👨‍💻 About Me
+## ABOUT ME
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=67D5E8&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Chaitanya+Gomaskar;Student+Developer+%7C+Full-Stack+Enthusiast;Turning+Ideas+Into+Digital+Experiences"
-    alt="Animated introduction"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=67D5E8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Chaitanya+Gomaskar.;I+build+web+experiences.;I+turn+ideas+into+working+applications."
+    alt="Introduction"
   />
 </p>
 
-<p align="center">
-  I'm a <b>student developer</b> passionate about building modern web applications,
-  exploring emerging technologies, and solving real-world problems through code.
+<table width="100%">
+<tr>
+<td width="58%" valign="middle">
+
+### Building. Exploring. Evolving.
+
+I'm a **student developer** passionate about creating useful digital experiences and understanding the technology behind them.
+
+My interests span the full development journey — from crafting intuitive frontend interfaces to building backend systems, working with databases, and exploring intelligent applications.
+
+I believe in learning by building, solving real problems, and continuously improving the way I write code.
+
+<p>
+  <a href="#projects">
+    <img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-123B55?style=for-the-badge&logo=github&logoColor=67D5E8"/>
+  </a>
+  <a href="#contact">
+    <img src="https://img.shields.io/badge/LET'S%20CONNECT-123B55?style=for-the-badge&logo=linkedin&logoColor=67D5E8"/>
+  </a>
 </p>
 
-<p align="center">
-  I enjoy understanding how software works end to end — from crafting responsive
-  user interfaces to developing backend services, designing APIs, and integrating databases.
-</p>
+</td>
+<td width="42%" valign="middle">
 
----
+### CURRENT FOCUS
 
-### 🚀 What I Do
+**01 — Full-Stack Development**
 
-<table align="center">
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🌐 Web Development</h3>
-      - Build full-stack applications.
-      - Create responsive interfaces with React.js and Tailwind CSS.
-      - Develop REST APIs using Node.js and Express.js.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🗄️ Backend & Databases</h3>
-      - Work with MongoDB and SQL.
-      - Explore API architecture and application logic.
-      - Understand database integration and data management.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Data & Emerging Tech</h3>
-      - Explore Python and data science.
-      - Practise data analysis and visualization.
-      - Learn AI/ML concepts and their applications.
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 Continuous Learning</h3>
-      - Practise Data Structures and Algorithms.
-      - Improve problem-solving skills.
-      - Learn through projects, debugging, and collaboration.
-    </td>
-  </tr>
+<sub>React · Node.js · Express · MongoDB</sub>
+
+**02 — Backend Engineering**
+
+<sub>REST APIs · Database Integration · Server Logic</sub>
+
+**03 — Data & AI/ML**
+
+<sub>Python · Data Analysis · Machine Learning Exploration</sub>
+
+**04 — Problem Solving**
+
+<sub>Data Structures · Algorithms · Python</sub>
+
+</td>
+</tr>
 </table>
 
----
-
-### 🧭 My Developer Journey
-
 <p align="center">
-  <img src="https://img.shields.io/badge/01-BUILD-123B55?style=for-the-badge&logo=code&logoColor=67D5E8"/>
-  <img src="https://img.shields.io/badge/02-EXPLORE-123B55?style=for-the-badge&logo=github&logoColor=67D5E8"/>
-  <img src="https://img.shields.io/badge/03-LEARN-123B55?style=for-the-badge&logo=bookstack&logoColor=67D5E8"/>
-  <img src="https://img.shields.io/badge/04-IMPROVE-123B55?style=for-the-badge&logo=rocket&logoColor=67D5E8"/>
+  <img src="https://img.shields.io/badge/MINDSET-Always%20Learning-101F3D?style=flat-square&labelColor=080D1B"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/APPROACH-Learn%20By%20Building-123B55?style=flat-square&labelColor=080D1B"/>
+  &nbsp;
+  <img src="https://img.shields.io/badge/FOCUS-Continuous%20Growth-0E7490?style=flat-square&labelColor=080D1B"/>
 </p>
 
 <p align="center">
-  <i>"Curiosity drives me. Consistency develops me. Building defines me."</i>
-</p>
-
-<p align="center">
-  <a href="#technology">
-    <img src="https://img.shields.io/badge/Explore%20My%20Tech%20Stack-123B55?style=for-the-badge&logo=github&logoColor=67D5E8"/>
-  </a>
-  &nbsp;
-  <a href="#projects">
-    <img src="https://img.shields.io/badge/View%20My%20Projects-123B55?style=for-the-badge&logo=github&logoColor=67D5E8"/>
-  </a>
-  &nbsp;
-  <a href="#contact">
-    <img src="https://img.shields.io/badge/Connect%20With%20Me-123B55?style=for-the-badge&logo=linkedin&logoColor=67D5E8"/>
-  </a>
+  <i>Turning curiosity into code, and ideas into real-world applications.</i>
 </p>
 
 
