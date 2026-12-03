@@ -36,110 +36,14 @@
 
 ---
 
+### :man_technologist: About Me
 
-<!-- ================= ABOUT ME ================= -->
-
-<a id="about"></a>
-
-<p align="left">
-  <sup>01 &nbsp;/&nbsp; THE DEVELOPER BEHIND THE CODE</sup>
-</p>
-
-<h1 align="left">
-  Hey, I'm Chaitanya.<br/>
-  <span> I build things for the web.</span>
-</h1>
-
-<p align="left">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=67D5E8&vCenter=true&width=550&lines=Student+Developer;Full-Stack+Development+Enthusiast;Problem+Solver+%7C+Lifelong+Learner"
-    alt="Developer roles"
-  />
-</p>
-
-<p align="left">
-  I'm a student developer driven by curiosity and a passion for technology.
-  I enjoy transforming ideas into functional applications and understanding
-  the engineering behind every feature — from the interface people interact
-  with to the systems that power it.
-</p>
-
-<p align="left">
-  My approach is simple: <b>learn by building, improve through experimentation,
-  and grow by solving real problems.</b>
-</p>
-
-<br/>
-
-<p align="left">
-  <sup>WHAT I'M INTERESTED IN</sup>
-</p>
-
-<h3>01 &nbsp; Full-Stack Engineering</h3>
-<p>
-  Creating responsive web experiences and connecting frontend interfaces
-  with backend services, APIs, and databases.
-</p>
-<p>
-  <sub>React.js &nbsp; / &nbsp; Node.js &nbsp; / &nbsp; Express.js &nbsp; / &nbsp; MongoDB</sub>
-</p>
-
-<hr/>
-
-<h3>02 &nbsp; Backend & Systems</h3>
-<p>
-  Understanding application architecture, server-side logic,
-  API design, authentication, and data management.
-</p>
-<p>
-  <sub>REST APIs &nbsp; / &nbsp; SQL &nbsp; / &nbsp; Database Design</sub>
-</p>
-
-<hr/>
-
-<h3>03 &nbsp; Data & Intelligent Technologies</h3>
-<p>
-  Exploring how data can reveal insights and how AI/ML can
-  contribute to practical applications.
-</p>
-<p>
-  <sub>Python &nbsp; / &nbsp; NumPy &nbsp; / &nbsp; Pandas &nbsp; / &nbsp; Data Visualization</sub>
-</p>
-
-<hr/>
-
-<h3>04 &nbsp; Problem Solving</h3>
-<p>
-  Strengthening programming fundamentals and algorithmic thinking
-  through consistent practice.
-</p>
-<p>
-  <sub>Python &nbsp; / &nbsp; Data Structures &nbsp; / &nbsp; Algorithms</sub>
-</p>
-
-<br/>
-
-<p align="left">
-  <sup>CURRENTLY FOCUSED ON</sup>
-</p>
-
-<h3>Becoming a better engineer, one project at a time.</h3>
-
-<p align="left">
-  <a href="#projects">VIEW MY WORK ↗</a>
-  &nbsp;&nbsp;&nbsp; / &nbsp;&nbsp;&nbsp;
-  <a href="#technology">TECH STACK ↗</a>
-  &nbsp;&nbsp;&nbsp; / &nbsp;&nbsp;&nbsp;
-  <a href="#contact">CONTACT ↗</a>
-</p>
-
-<br/>
-
-<p align="left">
-  <sub>DESIGNING WITH PURPOSE. DEVELOPING WITH CURIOSITY.</sub>
-</p>
-
-<!-- =============== END ABOUT ME =============== -->
+- Passionate about building **responsive, user-friendly, and scalable web applications**.
+- Interested in developing complete web solutions, from intuitive frontend interfaces to reliable backend systems.
+- Focused on writing **clean, maintainable, and efficient code** while following good development practices.
+- Continuously improving my problem-solving skills through **Data Structures and Algorithms using Python**.
+- Enjoy learning new technologies, exploring practical solutions, and turning ideas into real-world applications.
+- Aspiring to contribute to meaningful projects, collaborate with developers, and grow as a full-stack developer.
 
 
 ---
