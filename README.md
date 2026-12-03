@@ -36,76 +36,52 @@
 
 ---
 
-
 <a id="about"></a>
 
-## ABOUT ME
+## About Me
 
-<p align="center">
+<p align="left">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=67D5E8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Chaitanya+Gomaskar.;I+build+web+experiences.;I+turn+ideas+into+working+applications."
-    alt="Introduction"
+    src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=3000&pause=1000&color=67D5E8&vCenter=true&width=600&lines=Hey%2C+I'm+Chaitanya+Gomaskar.;Developer+by+curiosity.+Builder+by+passion.;Always+learning.+Always+creating."
+    alt="Animated introduction"
   />
 </p>
 
-<table width="100%">
-<tr>
-<td width="58%" valign="middle">
+### Turning ideas into digital experiences.
 
-### Building. Exploring. Evolving.
+I'm a student developer who enjoys building modern web applications, exploring new technologies, and solving problems through code.
 
-I'm a **student developer** passionate about creating useful digital experiences and understanding the technology behind them.
+My journey revolves around understanding how software works — from creating intuitive user interfaces to developing backend systems, designing APIs, and connecting databases.
 
-My interests span the full development journey — from crafting intuitive frontend interfaces to building backend systems, working with databases, and exploring intelligent applications.
+I enjoy taking an idea, breaking it down, and turning it into something functional.
 
-I believe in learning by building, solving real problems, and continuously improving the way I write code.
+---
 
-<p>
-  <a href="#projects">
-    <img src="https://img.shields.io/badge/EXPLORE%20PROJECTS-123B55?style=for-the-badge&logo=github&logoColor=67D5E8"/>
-  </a>
-  <a href="#contact">
-    <img src="https://img.shields.io/badge/LET'S%20CONNECT-123B55?style=for-the-badge&logo=linkedin&logoColor=67D5E8"/>
-  </a>
+**WHAT I WORK ON**
+
+- **Web Development** — Building responsive applications with React.js and Tailwind CSS.
+- **Backend Development** — Creating REST APIs and server-side functionality with Node.js and Express.js.
+- **Databases** — Working with MongoDB and SQL to manage and structure application data.
+- **Data & AI/ML** — Exploring Python, data analysis, visualization, and machine learning concepts.
+- **Problem Solving** — Practising Data Structures and Algorithms to develop stronger programming fundamentals.
+
+---
+
+**CURRENTLY GROWING IN**
+
+`Full-Stack Development` &nbsp; `Backend Engineering` &nbsp; `Python` &nbsp; `DSA` &nbsp; `AI/ML`
+
+<p align="left">
+  <a href="#projects">Explore my projects ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#technology">Explore my technologies ↗</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="#contact">Get in touch ↗</a>
 </p>
 
-</td>
-<td width="42%" valign="middle">
-
-### CURRENT FOCUS
-
-**01 — Full-Stack Development**
-
-<sub>React · Node.js · Express · MongoDB</sub>
-
-**02 — Backend Engineering**
-
-<sub>REST APIs · Database Integration · Server Logic</sub>
-
-**03 — Data & AI/ML**
-
-<sub>Python · Data Analysis · Machine Learning Exploration</sub>
-
-**04 — Problem Solving**
-
-<sub>Data Structures · Algorithms · Python</sub>
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/MINDSET-Always%20Learning-101F3D?style=flat-square&labelColor=080D1B"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/APPROACH-Learn%20By%20Building-123B55?style=flat-square&labelColor=080D1B"/>
-  &nbsp;
-  <img src="https://img.shields.io/badge/FOCUS-Continuous%20Growth-0E7490?style=flat-square&labelColor=080D1B"/>
+<p align="left">
+  <sub>— Curious mind. Practical learner. Continuous builder.</sub>
 </p>
-
-<p align="center">
-  <i>Turning curiosity into code, and ideas into real-world applications.</i>
-</p>
-
 
 ---
 
